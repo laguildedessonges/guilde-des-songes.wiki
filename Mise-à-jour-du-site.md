@@ -24,7 +24,9 @@ dans [`src/data/ressources.js`](https://github.com/stillebx/guilde-des-songes/bl
 n'est pas là, la vignette annonce « Bientôt disponible » plutôt que d'offrir un
 lien mort.
 
-### Deux partenaires de plus — 5 septembre
+### La page Partenaires — 5 septembre
+
+Deux partenaires de plus :
 
 - **Ludimania**, le festival de jeu de Saint-Apollinaire, à l'Espace Tabourot
   des Accords : deux jours gratuits chaque année, éditeurs et animations.
@@ -33,6 +35,11 @@ lien mort.
 
 La vignette accepte désormais de se passer d'adresse — Tales of C. n'est ni un
 lieu ni une boutique. Le chapô de la page a été réécrit au passage.
+
+**La Clepsydre** affiche ses avantages adhérents : boisson offerte au MJ, et
+consommation à 4 €/h/personne. Deux pastilles plutôt qu'une seule ligne, qui
+réunies débordaient de la vignette en mobile — le champ des avantages accepte
+donc maintenant une liste autant qu'un avantage isolé.
 
 ### Adhésion et soirées mensuelles — 5 septembre
 
