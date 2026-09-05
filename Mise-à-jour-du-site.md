@@ -6,6 +6,57 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Une page « Ressources » — 5 septembre
+
+Nouvelle entrée dans la barre de navigation et nouvelle page `/ressources`,
+pour les documents de la vie associative. Deux vignettes côte à côte, au même
+gabarit que les cartes de la page Partenaires.
+
+- **La charte pour de bonnes parties** — en préparation : ce que la Guilde
+  attend autour de la table, joueur·ses comme meneur·ses.
+- **Le flyer de l'association** — l'affiche de la saison 26-27, téléchargeable.
+
+**Pour publier un document** : déposer le fichier dans `src/documents/` sous le
+nom attendu, et c'est tout — le bouton « Télécharger » apparaît de lui-même au
+build, comme un numéro de gazette. L'extension n'a pas d'importance (`.pdf`,
+`.png`, `.docx`…), seul le nom compte : il est indiqué par le champ `fichier`
+dans [`src/data/ressources.js`](https://github.com/stillebx/guilde-des-songes/blob/main/src/data/ressources.js). Tant que le fichier
+n'est pas là, la vignette annonce « Bientôt disponible » plutôt que d'offrir un
+lien mort.
+
+### Deux partenaires de plus — 5 septembre
+
+- **Ludimania**, le festival de jeu de Saint-Apollinaire, à l'Espace Tabourot
+  des Accords : deux jours gratuits chaque année, éditeurs et animations.
+- **Tales of C.**, duo d'auteurs dijonnais de scénarios lovecraftiens ancrés
+  dans l'Histoire, dont les PDF sont en accès libre.
+
+La vignette accepte désormais de se passer d'adresse — Tales of C. n'est ni un
+lieu ni une boutique. Le chapô de la page a été réécrit au passage.
+
+### Adhésion et soirées mensuelles — 5 septembre
+
+- La carte **« Mineur·es »** de la page d'accueil précise que l'autorisation
+  parentale est requise, et que les parents peuvent être accompagnateurs.
+- Le chapô de l'agenda dit que **les soirées mensuelles sont ouvertes à toutes
+  et tous**, sans compte Discord : le site propose son formulaire, un pseudo
+  personnel suffit.
+
+### L'agenda s'affiche sans attente — 5 septembre
+
+La feuille Google met environ **trois secondes** à répondre. Jusqu'ici la
+requête ne partait qu'à l'ouverture de la page Agenda, et ces trois secondes se
+passaient devant « Chargement de l'agenda… ». Elle part désormais **dès
+l'ouverture du site**, quelle que soit la page d'arrivée : en cliquant sur
+« Agenda » depuis une autre page, la liste est complète en une douzaine de
+millisecondes, sans écran d'attente. La réponse est gardée en mémoire et
+redemandée en arrière-plan seulement au-delà de cinq minutes, pour que les
+places restantes ne se figent pas.
+
+Une arrivée **directe** sur `/agenda` (lien partagé, favori) affiche toujours
+l'attente : les trois secondes de la feuille sont incompressibles côté
+navigateur.
+
 ### Témoignages d'adhérents — 5 septembre
 
 Nouvelle section sur la page d'accueil, entre « Infos pratiques » et « Nous
