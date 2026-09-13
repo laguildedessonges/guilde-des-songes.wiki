@@ -6,6 +6,30 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Le site n'inscrit plus, il écrit à la Guilde — 12 septembre
+
+La Guilde veut d'abord échanger avec la personne — répondre à ses questions,
+l'accueillir si c'est sa première partie. Le formulaire des soirées mensuelles
+**prépare donc un message vers la boîte de l'association**, et c'est la Guilde
+qui inscrit ensuite, à la main ou en guidant vers le Discord.
+
+- **Une soirée mensuelle ouvre son formulaire même sans quota** dans la colonne
+  « Places ». Elle accueille, c'est tout : ni compteur ni limite annoncée.
+- **Le site n'écrit plus rien dans la feuille.** `doPost` a disparu du script :
+  un point d'écriture public que plus personne n'appelle n'aurait laissé qu'une
+  porte ouverte sur le classeur.
+- **Les inscriptions arrivent par deux chemins**, dans le même registre :
+  saisies à la main, ou relevées sur l'événement Discord. La colonne
+  « Origine » cesse d'être imposée — « Discord » appartient au script, le reste
+  est à vous.
+
+> **À faire dans le classeur** : un push sur GitHub ne met pas à jour le script
+> de la feuille. Tant que la version de
+> [`docs/agenda-google-sheet.gs`](https://github.com/stillebx/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs) n'est pas
+> recopiée dans l'éditeur Apps Script et redéployée, le `doPost` de l'ancien
+> déploiement reste en place. Le site, lui, ne fait plus que lire l'agenda : il
+> fonctionne normalement en attendant.
+
 ### Une page « Ressources » — 5 septembre
 
 Nouvelle entrée dans la barre de navigation et nouvelle page `/ressources`,
