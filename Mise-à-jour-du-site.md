@@ -6,6 +6,27 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Le site occupe tout l'écran, quel que soit le navigateur — 13 septembre
+
+Vérification de l'affichage sur toutes les pages, du grand écran (1920 px) au
+mobile (375 px), en clair comme en sombre : rien ne déborde, l'entête et le pied
+de page vont bord à bord, et le pied de page reste collé en bas des pages
+courtes (gazette, ressources). Deux corrections en ressortent :
+
+- **Hauteur de la fenêtre sur mobile.** Sur Safari iOS et Chrome Android, la
+  hauteur « 100vh » compte la barre d'adresse rétractée : sur une page courte,
+  le pied de page se retrouvait sous cette barre et la page défilait pour
+  rien. Le site suit désormais la hauteur réellement visible (`100dvh`), avec
+  l'ancienne valeur en repli pour les navigateurs plus anciens.
+- **Brume sans WebGL.** Quand le navigateur ne fournit pas WebGL (accélération
+  désactivée, navigateur ancien, certains modes privés), la brume renonçait
+  avec une erreur. Elle renonce maintenant en silence : le site s'affiche
+  complet, sur son fond uni.
+
+Les propriétés CSS utilisées par le site (`color-mix`, `text-wrap: balance`,
+`backdrop-filter`, `dvh`) sont prises en charge par Safari 16.4+, Firefox 121+
+et Chrome 108+ ; en deçà, elles se dégradent sans casser la mise en page.
+
 ### Le site n'inscrit plus, il écrit à la Guilde — 12 septembre
 
 La Guilde veut d'abord échanger avec la personne — répondre à ses questions,
