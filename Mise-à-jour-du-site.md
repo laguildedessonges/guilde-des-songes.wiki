@@ -6,6 +6,48 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Les intéressés Discord passent par GitHub — 13 septembre
+
+La relève des « Intéressé·e » sur les événements Discord ne marchait pas, et ne
+pouvait pas marcher : Discord bloque à l'entrée (code 40333) tout appel de bot
+venu des serveurs de Google, d'où s'exécute le script de la feuille. Seule la
+vérification du jeton passait, d'où un diagnostic trompeur.
+
+**Comment ça marche maintenant**
+
+- **Chez GitHub**, la tâche « Relever les intéressés Discord »
+  ([`.github/workflows/releve-discord.yml`](https://github.com/stillebx/guilde-des-songes/blob/main/.github/workflows/releve-discord.yml))
+  interroge Discord toutes les quinze minutes et publie la liste des
+  intéressés de chaque événement à venir dans `interesses.json`, sur la
+  branche [`donnees`](https://github.com/stillebx/guilde-des-songes/tree/donnees)
+  — une branche à part, réécrite à chaque passage, qui ne déclenche aucun
+  déploiement du site.
+- **La feuille** ne parle plus à Discord : elle lit ce fichier et reporte les
+  intéressés dans le registre d'inscriptions, comme avant. Le jeton du bot a
+  quitté Apps Script pour le secret `DISCORD_TOKEN` du dépôt.
+- **Le décompte des places** en découle : dès qu'un nombre est écrit dans la
+  colonne « Places » d'une ligne reliée à un événement Discord, le site
+  affiche les places restantes et « Complet » au bout, intéressés Discord et
+  inscriptions à la main confondus.
+
+**Dans le menu « Guilde »**
+
+- *Relever les inscrits Discord* rend compte ligne par ligne : intéressés
+  trouvés, ajoutés, retirés, ou la raison pour laquelle la ligne est passée
+  (pas de lien, lien de salon plutôt que d'événement, événement disparu).
+- *Vérifier le lien avec Discord* contrôle que le relevé est là et frais,
+  programme la relève automatique si elle manque, et liste les événements
+  Discord qu'aucune ligne ne relie encore, avec le lien tout prêt à coller
+  dans la colonne « Lien Discord ».
+
+La relève tient désormais en quelques secondes : le registre est lu une fois
+et écrit une fois, au lieu d'un appel à Google par intéressé.
+
+> **À faire dans le classeur** : recopier la version de
+> [`docs/agenda-google-sheet.gs`](https://github.com/stillebx/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs)
+> dans l'éditeur Apps Script. La propriété `DISCORD_TOKEN` des Paramètres du
+> projet ne sert plus et peut être supprimée.
+
 ### Grands écrans, et brume sans quadrillage sous Windows — 13 septembre
 
 Deux retours d'affichage depuis un grand moniteur sous Chrome pour Windows.
