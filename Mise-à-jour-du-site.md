@@ -6,6 +6,27 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Grands écrans, et brume sans quadrillage sous Windows — 13 septembre
+
+Deux retours d'affichage depuis un grand moniteur sous Chrome pour Windows.
+
+- **Le site grandit avec l'écran.** La colonne de contenu était plafonnée à
+  1060 px : sur un écran de 2560 px, elle n'occupait que 41 % de la largeur,
+  le reste n'était que brume. Le gabarit est désormais en unités relatives et,
+  au-delà d'environ 1780 px de large, la taille de base suit la fenêtre : tout
+  s'agrandit en proportion (colonne, bandes, cartes, pastilles, texte), comme
+  un zoom automatique. La colonne occupe maintenant 60 % d'un écran de
+  2560 px comme de 1920 px. En dessous de 1780 px, et en mobile, rien ne
+  change. Le facteur se règle en une ligne dans
+  [`src/style.css`](https://github.com/stillebx/guilde-des-songes/blob/main/src/style.css)
+  (règle `html { font-size: clamp(16px, 0.9vw, 28px) }`).
+- **Plus de rectangles dans la brume.** Sous Chrome pour Windows, de grands
+  rectangles aux bords nets apparaissaient dans la brume. Le calcul du bruit
+  reposait sur un sinus de très grands nombres, que le pilote graphique de
+  Windows (ANGLE sur Direct3D) approxime mal : chaque case du quadrillage du
+  bruit ressortait. Le hachage n'utilise plus de sinus et ses coordonnées sont
+  bornées ; la brume est identique sur Mac, où elle était déjà lisse.
+
 ### Le site occupe tout l'écran, quel que soit le navigateur — 13 septembre
 
 Vérification de l'affichage sur toutes les pages, du grand écran (1920 px) au
