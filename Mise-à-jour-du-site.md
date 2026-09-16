@@ -6,6 +6,55 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Les soirées mensuelles retrouvent leur bouton Discord — 16 septembre
+
+**Le bouton « S'inscrire sur le Discord » manquait aux soirées mensuelles**,
+alors que la feuille portait bien le lien de l'événement — c'est lui qui fait
+remonter les intéressés. Il y avait deux obstacles l'un derrière l'autre.
+
+Le premier tenait au script de la feuille : il **effaçait ce lien** avant de
+l'envoyer au site, et pour les soirées mensuelles seulement. La règle datait du
+temps où le formulaire était leur unique guichet ; depuis, le site en propose
+deux. Le lien est maintenant transmis comme celui des autres lignes.
+
+Le second tenait au déploiement. Le symptôme le désignait, avec le recul : tous
+les liens des événements arrivaient, aucun des neuf soirées mensuelles — or
+seule l'ancienne version du script traitait ces deux onglets différemment.
+
+> **Bon à savoir, et c'est ce qui nous a coûté le plus de temps** : enregistrer
+> le script ne suffit pas. L'adresse que le site interroge sert une **version
+> figée** ; tant qu'on ne publie pas une nouvelle version, le site continue de
+> recevoir l'ancien code, quoi qu'on modifie. Dans l'éditeur :
+> *Déployer → Gérer les déploiements →* crayon → *Version : « Nouvelle version »*.
+
+La soirée du 10 octobre affiche donc désormais **« 9 intéressé·es sur Discord »**,
+son bouton d'inscription vers l'événement, et le formulaire juste en dessous
+pour qui n'est pas encore sur le serveur.
+
+### Lecture au téléphone et alignements — 16 septembre
+
+**Les textes restent justifiés au téléphone**, dans les témoignages comme dans la
+gazette : ils repassaient au fer à gauche sur petit écran, ce qui rompait avec le
+reste du site.
+
+**La zone d'inscription d'une partie est alignée sur un seul axe** — le décompte
+des personnes annoncées, le bouton Discord, la phrase qui présente le second
+guichet et le formulaire. Auparavant le décompte restait à gauche pendant que le
+formulaire s'en allait vers le centre, et le formulaire s'étirait sur toute la
+largeur du cadre dans les fenêtres ouvertes depuis la gazette.
+
+**Dans la gazette**, la soirée d'octobre porte son lien d'inscription Discord
+directement dans le texte, et tout renvoi hors du site s'ouvre à côté : suivi
+dans le même onglet, il faisait perdre au lecteur le numéro qu'il lisait.
+
+### Le QR code du flyer revient au Linktree — 16 septembre
+
+L'affiche promet « notre site internet **et nos réseaux sociaux** » : le Linktree
+tient cette promesse, l'adresse du site seule ne la tenait qu'à moitié. Il reste
+en outre re-pointable, là où un QR figé sur une adresse ne l'est plus une fois
+les flyers imprimés. Le contenu de l'affiche est inchangé — mêmes dates, même
+permanence, même mise en page.
+
 ### Les dates du numéro prennent la forme de mini calendriers — 16 septembre
 
 **Une seule forme pour toutes les dates.** Elles se présentaient de trois façons
