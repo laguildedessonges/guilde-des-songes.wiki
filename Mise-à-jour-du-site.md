@@ -6,6 +6,36 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Le numéro 1 s'étoffe : résumé de session repliable et saison des One Shot — 16 septembre
+
+**La Gazette a grandi.** Le numéro s'enrichit de la campagne de Marcus, *Les Six
+Anneaux du Dragon*, avec son cadre de jeu, le monde de Yūgen et le résumé de sa
+dernière session — le chapitre 11, « La Passerelle ».
+
+**Un résumé de session est long.** Celui-ci fait près de cinquante paragraphes :
+affiché d'un bloc, il écraserait tout le reste du numéro. Il arrive donc
+**replié** : on lit son titre et son premier paragraphe, et le reste s'ouvre d'un
+clic, sans quitter la page ni rien recharger. C'est la mise en page adoptée
+partout où un numéro annonce « Un résumé de la dernière session est disponible ! ».
+
+**La saison des soirées One Shot est annoncée.** Une nouvelle section, entre le
+programme du mois et le récapitulatif, donne les **neuf dates** de la saison — du
+10 octobre 2026 au 19 juin 2027, tous des samedis de 18h30 à 23h45 à l'Espace
+Baudelaire. Chaque date **ouvre la soirée dans une fenêtre, sans quitter le
+numéro**, formulaire d'inscription compris. Les jeux et les MJ du 10 octobre sont
+déjà connus ; pour les suivants, ils seront annoncés d'ici là.
+
+Le récapitulatif des activités est désormais découpé par MJ, chaque sous-partie
+titrée par les jeux dont il est question : *DD5* et *TLOU* par Thierry, *Les Six
+Anneaux du Dragon* par Marcus.
+
+> **Pour les prochains numéros** : le résumé de session s'écrit dans un bloc
+> `:::resume Titre … :::` — le premier paragraphe sert d'aperçu, le reste se
+> déplie. Le détail des conventions (gras des lieux, italique des jeux, dates
+> cliquables) est dans le
+> [CLAUDE.md](https://github.com/laguildedessonges/guilde-des-songes/blob/main/CLAUDE.md)
+> du dépôt.
+
 ### La Gazette paraît, et ses dates ouvrent les parties — 16 septembre
 
 **Le premier numéro est en ligne.** *La Guilde se présente* rassemble une
