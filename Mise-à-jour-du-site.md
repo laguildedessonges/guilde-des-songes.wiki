@@ -6,6 +6,37 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Les dates du numéro prennent la forme de mini calendriers — 16 septembre
+
+**Une seule forme pour toutes les dates.** Elles se présentaient de trois façons
+dans le numéro — un gras dans le texte pour le programme, un lien pour la soirée
+d'octobre, une liste à puces pour la saison. Elles sont désormais des **mini
+cartes de calendrier** : le jour en grand, le mois et l'année dessous.
+
+Chaque entrée du programme pose sa carte à gauche, le texte se lisant à côté et
+centré en face d'elle ; la carte mène au jour correspondant de l'agenda, et la
+soirée s'ouvre dans une fenêtre sans quitter le numéro. La série des prochaines
+soirées One Shot, elle, se range en une ligne centrée de ces mêmes cartes.
+
+Deux jours d'affilée tiennent sur une carte — le festival *Ludimania* des 5 et 6
+septembre affiche « 5–6 » —, et une date qui ne figure pas dans l'agenda reste un
+simple repère, sans renvoi trompeur.
+
+**Le formulaire d'inscription a retrouvé sa taille.** Dans les fenêtres ouvertes
+depuis la gazette, il s'étirait sur toute la largeur du cadre : le champ
+devenait démesuré et le bouton partait loin de lui. Il garde maintenant la même
+largeur partout, son message de confirmation aussi, et une partie seule dans une
+fenêtre s'y centre au lieu de laisser un grand vide sous elle.
+
+Au passage, la première session de la campagne *Knight* de Julian rejoint
+l'entrée du 19 septembre.
+
+> **Pour les prochains numéros** : une entrée datée s'écrit
+> `:::date 2026-09-11`, la carte se plaçant toute seule ; une série de dates
+> s'écrit `:::soirees` avec une date par ligne. Le détail est dans le
+> [CLAUDE.md](https://github.com/laguildedessonges/guilde-des-songes/blob/main/CLAUDE.md)
+> du dépôt.
+
 ### Le numéro 1 s'étoffe : résumé de session repliable et saison des One Shot — 16 septembre
 
 **La Gazette a grandi.** Le numéro s'enrichit de la campagne de Marcus, *Les Six
