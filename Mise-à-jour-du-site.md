@@ -6,6 +6,56 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### La Gazette paraît, et ses dates ouvrent les parties — 16 septembre
+
+**Le premier numéro est en ligne.** *La Guilde se présente* rassemble une
+présentation du projet, les informations générales sur l'association, le
+programme détaillé de septembre et le récapitulatif de l'été rôlistique.
+
+Le numéro se lit **en ligne, et seulement en ligne** : il n'y a rien à
+télécharger. Le bouton **Partager le numéro** passe par le partage du téléphone
+quand il existe, et copie le lien sinon — c'est ce lien que l'on fait circuler.
+
+**Chaque date du programme est cliquable**, et ouvre la ou les parties de ce
+jour-là dans une fenêtre, **sans quitter le numéro** : inutile d'aller à
+l'agenda puis de revenir pour la date suivante. L'inscription s'y fait comme sur
+l'agenda. Le lien mène tout de même à l'agenda si on l'ouvre dans un autre
+onglet, ou si on le copie pour l'envoyer à quelqu'un.
+
+La mise en forme suit le document d'origine : le **gras** des lieux et
+l'*italique* des titres de jeux sont conservés. Le programme porte son
+avertissement — il n'est pas exhaustif, il peut changer, et c'est le Discord ou
+l'agenda qui font foi.
+
+> **Pour les prochains numéros** : déposer un fichier Markdown dans
+> `src/gazette/`, avec son titre, son numéro, sa date et une phrase de résumé.
+> Il est listé et publié tout seul. Les consignes de mise en forme sont dans le
+> [CLAUDE.md](https://github.com/laguildedessonges/guilde-des-songes/blob/main/CLAUDE.md)
+> du dépôt.
+
+### Le compteur de places annonce le total — 16 septembre
+
+Le compteur affiche maintenant **« 2/4 places restantes »** plutôt que
+« 2 places restantes » : le nombre annoncé par le MJ reste sous les yeux, et
+l'écart entre les deux chiffres montre ce que les intéressés relevés sur Discord
+ont déjà pris. Une table déclarée pleine affiche toujours « Complet ».
+
+Le **décompte des personnes annoncées** (« 9 inscrit·es ») ne se montre plus que
+sur les **soirées mensuelles**. Ailleurs, une table parle par son compteur de
+places, et seulement si le MJ en a annoncé un : un nombre d'inscrits sans total
+en regard ne renseignait sur rien.
+
+Les **soirées mensuelles accueillent par les deux guichets** : le bouton Discord
+quand la ligne de la feuille donne un lien, et le formulaire du site juste en
+dessous, pour qui n'a pas de compte Discord ou n'a pas encore rejoint le serveur.
+Tant que la colonne « Lien Discord » d'une soirée est vide, seul le formulaire
+s'affiche.
+
+> **À faire dans la feuille** : écrire un nombre dans la colonne **« Places »**
+> d'une ligne pour allumer son compteur — sans nombre, pas de compteur. Et
+> coller le lien de l'événement Discord dans **« Lien Discord »** pour que la
+> soirée propose aussi l'inscription par le serveur.
+
 ### Les intéressés Discord se voient sur l'agenda — 16 septembre
 
 Le relevé remontait bien les intéressés de chaque événement Discord, mais un
@@ -23,13 +73,9 @@ information, pas une jauge. Le libellé suit l'origine du décompte :
   mention de Discord puisqu'il n'y est pour rien ;
 - rien du tout quand personne ne s'est encore annoncé.
 
-Là où un nombre de places *est* renseigné, rien ne change : le compteur
-« X places restantes » dit déjà tout, et l'information ne s'y ajoute pas.
-
-> **Bon à savoir** : pour afficher de vraies places restantes plutôt qu'un
-> simple décompte, il suffit d'écrire un nombre dans la colonne « Places » de
-> la ligne concernée. Le compteur prend alors le relais, et « Complet »
-> s'affiche au bout.
+> **Revu le 16 septembre au soir** : ce décompte ne s'affiche désormais que sur
+> les **soirées mensuelles**, et le compteur de places montre le total (voir
+> l'entrée ci-dessus).
 
 ### La brume n'a plus sa couture — 16 septembre
 
