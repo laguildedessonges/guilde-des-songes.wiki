@@ -1,10 +1,49 @@
 Ce que le site sait faire de plus, dans l'ordre inverse des dates. Le mode
-d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://github.com/stillebx/guilde-des-songes/blob/main/CLAUDE.md),
+d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://github.com/laguildedessonges/guilde-des-songes/blob/main/CLAUDE.md),
 à la racine du dépôt.
 
 ---
 
 ## Septembre 2026
+
+### La brume n'a plus sa couture — 16 septembre
+
+Une arête bien droite traversait lentement l'écran, comme un rectangle posé
+sur le fond, visible sur toutes les pages : la brume du site.
+
+Le bruit qui dessine cette brume est tiré case par case sur un quadrillage, et
+les cases sont repliées tous les 289 pas pour garder des nombres petits — sans
+quoi la brume finirait par se déformer à mesure qu'elle dérive. Le repli
+portait sur la case et non sur ses coins : la case 288 se retrouvait bordée par
+la valeur de la case 289 au lieu de celle de la case 0, et la brume sautait
+d'un coup au lieu de se dégrader. Comme les cinq niveaux de détail franchissent
+ce repli au même endroit, leurs sauts s'additionnaient en une seule arête
+franche, qui dérivait avec la brume — d'où l'impression d'un carré flottant,
+apparu quelques secondes après l'ouverture de la page.
+
+Le repli porte désormais sur les coins du quadrillage : deux cases voisines
+lisent forcément la même valeur là où elles se touchent. Mesuré sur 163
+instants jusqu'à dix minutes d'animation et sur trois formats d'écran, l'écart
+maximum entre deux pixels voisins tombe de 121/255 à 2/255 — la valeur du
+dégradé normal, autrement dit plus aucune arête. La brume garde exactement la
+même densité et le même aspect.
+
+### Le dépôt a déménagé chez le compte de la guilde — 16 septembre
+
+Le dépôt du site est passé du compte personnel au compte `laguildedessonges`.
+L'adresse du site publié ne change pas, et la publication automatique à chaque
+modification continue comme avant.
+
+Une seule chose devait suivre pour de bon : l'URL du relevé Discord que lit la
+feuille. Le transfert d'un dépôt fait suivre les adresses de pages, mais pas
+celles des fichiers bruts — la feuille aurait fini par ne plus trouver
+`interesses.json`, et les intéressés Discord auraient cessé de remonter dans le
+décompte des places.
+
+> **À faire dans le classeur** : recopier la version de
+> [`docs/agenda-google-sheet.gs`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs)
+> dans l'éditeur Apps Script, pour que la feuille lise le relevé à sa nouvelle
+> adresse.
 
 ### Les intéressés Discord passent par GitHub — 13 septembre
 
@@ -16,10 +55,10 @@ vérification du jeton passait, d'où un diagnostic trompeur.
 **Comment ça marche maintenant**
 
 - **Chez GitHub**, la tâche « Relever les intéressés Discord »
-  ([`.github/workflows/releve-discord.yml`](https://github.com/stillebx/guilde-des-songes/blob/main/.github/workflows/releve-discord.yml))
+  ([`.github/workflows/releve-discord.yml`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/.github/workflows/releve-discord.yml))
   interroge Discord toutes les quinze minutes et publie la liste des
   intéressés de chaque événement à venir dans `interesses.json`, sur la
-  branche [`donnees`](https://github.com/stillebx/guilde-des-songes/tree/donnees)
+  branche [`donnees`](https://github.com/laguildedessonges/guilde-des-songes/tree/donnees)
   — une branche à part, réécrite à chaque passage, qui ne déclenche aucun
   déploiement du site.
 - **La feuille** ne parle plus à Discord : elle lit ce fichier et reporte les
@@ -44,7 +83,7 @@ La relève tient désormais en quelques secondes : le registre est lu une fois
 et écrit une fois, au lieu d'un appel à Google par intéressé.
 
 > **À faire dans le classeur** : recopier la version de
-> [`docs/agenda-google-sheet.gs`](https://github.com/stillebx/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs)
+> [`docs/agenda-google-sheet.gs`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs)
 > dans l'éditeur Apps Script. La propriété `DISCORD_TOKEN` des Paramètres du
 > projet ne sert plus et peut être supprimée.
 
@@ -60,7 +99,7 @@ Deux retours d'affichage depuis un grand moniteur sous Chrome pour Windows.
   un zoom automatique. La colonne occupe maintenant 60 % d'un écran de
   2560 px comme de 1920 px. En dessous de 1780 px, et en mobile, rien ne
   change. Le facteur se règle en une ligne dans
-  [`src/style.css`](https://github.com/stillebx/guilde-des-songes/blob/main/src/style.css)
+  [`src/style.css`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/src/style.css)
   (règle `html { font-size: clamp(16px, 0.9vw, 28px) }`).
 - **Plus de rectangles dans la brume.** Sous Chrome pour Windows, de grands
   rectangles aux bords nets apparaissaient dans la brume. Le calcul du bruit
@@ -109,7 +148,7 @@ qui inscrit ensuite, à la main ou en guidant vers le Discord.
 
 > **À faire dans le classeur** : un push sur GitHub ne met pas à jour le script
 > de la feuille. Tant que la version de
-> [`docs/agenda-google-sheet.gs`](https://github.com/stillebx/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs) n'est pas
+> [`docs/agenda-google-sheet.gs`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs) n'est pas
 > recopiée dans l'éditeur Apps Script et redéployée, le `doPost` de l'ancien
 > déploiement reste en place. Le site, lui, ne fait plus que lire l'agenda : il
 > fonctionne normalement en attendant.
@@ -128,7 +167,7 @@ gabarit que les cartes de la page Partenaires.
 nom attendu, et c'est tout — le bouton « Télécharger » apparaît de lui-même au
 build, comme un numéro de gazette. L'extension n'a pas d'importance (`.pdf`,
 `.png`, `.docx`…), seul le nom compte : il est indiqué par le champ `fichier`
-dans [`src/data/ressources.js`](https://github.com/stillebx/guilde-des-songes/blob/main/src/data/ressources.js). Tant que le fichier
+dans [`src/data/ressources.js`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/src/data/ressources.js). Tant que le fichier
 n'est pas là, la vignette annonce « Bientôt disponible » plutôt que d'offrir un
 lien mort.
 
@@ -185,7 +224,7 @@ inégales, et côte à côte les plus courts auraient laissé de grands vides. S
 700 px, l'identité passe au-dessus de la citation.
 
 **Pour en ajouter un** : ouvrir
-[`src/components/TestimonialsSection.vue`](https://github.com/stillebx/guilde-des-songes/blob/main/src/components/TestimonialsSection.vue)
+[`src/components/TestimonialsSection.vue`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/src/components/TestimonialsSection.vue)
 et compléter la liste `testimonials` (`name`, `role`, `quote`).
 
 ### Inscriptions et feuille Google — 4 septembre
@@ -216,7 +255,7 @@ Grosse série de changements sur le classeur qui pilote l'agenda.
   *Relever les inscrits Discord*, *Vérifier le lien avec Discord*.
 
 Le script complet et son mode d'emploi sont dans
-[`docs/agenda-google-sheet.gs`](https://github.com/stillebx/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs).
+[`docs/agenda-google-sheet.gs`](https://github.com/laguildedessonges/guilde-des-songes/blob/main/docs/agenda-google-sheet.gs).
 
 ---
 
