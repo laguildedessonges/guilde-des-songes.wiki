@@ -6,6 +6,31 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Les intéressés Discord se voient sur l'agenda — 16 septembre
+
+Le relevé remontait bien les intéressés de chaque événement Discord, mais un
+visiteur n'en voyait rien : le compteur du site ne dépend que de la colonne
+« Places », et aucune ligne n'en déclare de nombre. La mécanique tournait donc
+pour elle-même.
+
+Le décompte s'affiche maintenant à défaut de places annoncées, dans la même
+pastille en creux que le compteur mais en teinte plus douce — c'est une
+information, pas une jauge. Le libellé suit l'origine du décompte :
+
+- **« 15 intéressé·es sur Discord »** sur une ligne reliée à un événement du
+  serveur ;
+- **« 9 inscrit·es »** là où c'est le formulaire du site qui accueille, sans
+  mention de Discord puisqu'il n'y est pour rien ;
+- rien du tout quand personne ne s'est encore annoncé.
+
+Là où un nombre de places *est* renseigné, rien ne change : le compteur
+« X places restantes » dit déjà tout, et l'information ne s'y ajoute pas.
+
+> **Bon à savoir** : pour afficher de vraies places restantes plutôt qu'un
+> simple décompte, il suffit d'écrire un nombre dans la colonne « Places » de
+> la ligne concernée. Le compteur prend alors le relais, et « Complet »
+> s'affiche au bout.
+
 ### La brume n'a plus sa couture — 16 septembre
 
 Une arête bien droite traversait lentement l'écran, comme un rectangle posé
