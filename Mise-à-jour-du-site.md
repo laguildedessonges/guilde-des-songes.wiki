@@ -6,6 +6,88 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### Une recherche dans tout le site — 17 septembre
+
+**Une loupe dans la barre, à côté des réseaux.** Au clic, elle s'étire vers la
+gauche en champ de saisie et les résultats tombent juste dessous : une partie de
+l'agenda, un numéro de la gazette, un partenaire, une affiche, un passage de la
+lettre des fondateur·ices. Chaque résultat annonce d'où il vient, ce qu'il est,
+et montre l'extrait qui l'a fait ressortir.
+
+La recherche se fait **entièrement dans le navigateur** : le site est statique,
+il n'y a pas de serveur à interroger. L'index est construit à la publication à
+partir de ce que le site sait déjà — pages et sections de l'accueil, numéros,
+lettre, affiches, partenaires, ressources — et les parties de l'agenda s'y
+ajoutent à l'ouverture, puisqu'elles viennent de la feuille et changent sans
+reconstruction.
+
+La comparaison ignore accents, casse et ponctuation : « heresia » trouve
+« Heresia », « one shot » trouve « One-Shot ». Tous les mots demandés doivent se
+trouver quelque part, et le titre pèse plus lourd que le corps du texte.
+
+Le champ **s'arrête avant le dernier lien du menu** et s'étend vers la droite
+jusqu'au bord de la colonne, par-dessus les pastilles voisines : ouvert, c'est
+lui qu'on regarde, mais « Ressources » reste lisible. Au téléphone, où le menu
+est replié dans le burger, il reprend simplement sa place sous la loupe.
+
+> **Pour ajouter une page à la recherche** : ajouter sa ligne dans `PAGES`, en
+> haut de `src/data/recherche.js`. Le reste — gazette, affiches, partenaires,
+> ressources — s'y retrouve tout seul, puisque ces listes sont déjà celles qui
+> alimentent le site.
+
+### L'affiche des débuts sans coordonnées personnelles — 17 septembre
+
+**L'affiche de 1995 ne porte plus les coordonnées de ses fondateurs.** Elle est
+reprise du document d'origine — nette et en couleur, là où la version mise en
+ligne d'abord était délavée — et son bloc de contact de droite a été retiré :
+deux numéros de téléphone personnels et une adresse courriel, en clair sur une
+image téléchargeable. Les prénoms qui les annonçaient sont partis avec eux,
+n'ayant plus rien à annoncer.
+
+Le fond étant uni, la zone est **effacée** plutôt que floutée : il ne reste rien
+à deviner en agrandissant. Le bloc de gauche, lui, est intact — l'association,
+sa rue, sa commune.
+
+> **Règle pour les affiches à venir** : ce qui identifie une personne (numéro,
+> courriel privé) ne monte pas en ligne. Les coordonnées de l'association, si.
+
+### Les marges suivent la taille de l'écran — 17 septembre
+
+**Le contenu occupe la même part de la fenêtre partout** : 87 % de la largeur,
+soit exactement ce qu'il occupait déjà au téléphone. La colonne était jusque-là
+plafonnée à une largeur fixe ; la marge n'absorbait donc pas l'agrandissement de
+l'écran, elle le subissait — 24 px de chaque côté au téléphone, 381 px à
+1920 px, d'où de vastes bandes vides sur les moniteurs larges.
+
+Mesuré à 375, 1280, 1920 et 2560 px : 86 à 87 % d'occupation, des marges de 24,
+82, 124 et 165 px — proportionnelles, donc — et aucun débordement.
+
+Une colonne de texte reste sur **une seule colonne**, quelle que soit la place :
+sur un petit écran, deux colonnes se lisent mal ; sur un grand, le site n'a pas
+de texte assez long pour les remplir.
+
+### Le site se présente aux moteurs de recherche — 17 septembre
+
+**Le titre affiché par les moteurs** devient « La Guilde des Songes :
+Association de jeu de rôle à Dijon », et la **description** reprend mot pour mot
+la phrase d'accueil du site — c'est elle qui doit décider quelqu'un à cliquer,
+plutôt qu'une énumération de mots-clés.
+
+S'y ajoutent les **balises de partage** (titre, description, image, adresse)
+pour les réseaux et les messageries, et une **adresse canonique**, sans quoi un
+moteur peut tenir www, la racine et une URL suivie de paramètres pour autant de
+pages distinctes.
+
+Enfin un **plan du site**, écrit à la publication : une application à routeur
+n'offre aucun lien à suivre depuis un fichier statique, un moteur ne peut donc
+pas deviner `/agenda` ou `/notre-histoire`. Les numéros de la gazette y entrent
+d'eux-mêmes, puisque déposer un fichier suffit à les publier ; le `robots.txt`
+l'annonce.
+
+> **À faire une fois, côté Google** : déclarer le site dans la Search Console et
+> y soumettre `https://laguildedessonges.net/sitemap.xml`. Sans cela, le plan
+> existe mais personne ne vient le lire.
+
 ### L'histoire de la Guilde, et les affiches des conventions — 17 septembre
 
 **La Guilde raconte son histoire.** Depuis la section « Qui sommes-nous » de
