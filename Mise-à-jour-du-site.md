@@ -6,6 +6,30 @@ d'emploi au quotidien (où changer quel contenu) est dans [CLAUDE.md](https://gi
 
 ## Septembre 2026
 
+### L'histoire de la Guilde, et les affiches des conventions — 17 septembre
+
+**La Guilde raconte son histoire.** Depuis la section « Qui sommes-nous » de
+l'accueil, un bouton ouvre *Une lettre des fondateurs de la Guilde* : trente ans
+de parties, de déménagements et de conventions, de la première assemblée dans un
+parc de Saint-Apollinaire jusqu'aux soirées One Shot d'aujourd'hui.
+
+La lettre a sa propre page plutôt que de se déplier sur l'accueil : près de deux
+mille mots y auraient repoussé tout le reste hors de vue. Elle se lit comme un
+numéro de la gazette — lien de retour, titre, puis le texte sur toute la largeur
+de la colonne.
+
+**Les affiches des conventions y sont rassemblées**, derrière un second bouton,
+dans l'ordre chronologique : l'affiche des débuts à Saint-Apollinaire, puis les
+Conv'en Songes de 2014, 2018 et 2020 — cette dernière n'ayant jamais eu lieu.
+Chacune se télécharge d'un clic.
+
+> **Pour en ajouter une** : déposer l'image dans `src/documents/conventions/` et
+> ajouter sa ligne dans `src/data/conventions.js` (titre et légende). Les cartes
+> se mettent d'elles-mêmes au même format.
+
+Le texte de la lettre a été relu au passage — accords, accents, ponctuation — et
+passé à l'écriture inclusive employée sur le reste du site.
+
 ### Les soirées mensuelles retrouvent leur bouton Discord — 16 septembre
 
 **Le bouton « S'inscrire sur le Discord » manquait aux soirées mensuelles**,
